@@ -1,0 +1,13 @@
+# Team details shown on the "Dataset, methods and evaluation" page (Provenance and team tab).
+# This is the only file the team needs to edit. Names and student IDs were not found in the
+# project files, so they are left blank on purpose.
+
+course_code = "CCS3133"
+course_name = "Information Visualisation"
+project_title = "Design and Development of an Interactive Data Visualization Dashboard for Data-Driven Decision Making"
+team_name = "FYP_10_TEAM"
+
+# Copy one [[members]] block per team member and fill in name and student_id.
+[[members]]
+name = ""
+student_id = ""

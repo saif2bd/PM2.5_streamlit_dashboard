@@ -1,0 +1,19 @@
+source,copied_as,sha256,bytes,rows,columns,date_range,role
+working/dashboard_data/sites.parquet,sites.parquet,86d930db7dd714448a2217381004a144c871c12a45aaacb02669f8c9cffcf1d0,12908,92,11,,Site metadata and per-site summaries (92 cohort sites)
+working/dashboard_data/site_daily.parquet,site_daily.parquet,2f62b9a565aae82fb1afcd56b44b885e300bcbafbf9bcb2b1b2c911975b07629,475195,134412,6,2021-01-01 to 2024-12-31,Daily PM2.5 per site on the full 2021-2024 site-day grid
+working/dashboard_data/area_month.parquet,area_month.parquet,46b837240735e0afedec2bdd9cb7699ec421c32cffe393d874f8cfa9814d52f8,18115,480,6,2021-01-01 to 2024-12-01,Monthly metro panel mean with 95% CI and contributing sites
+working/dashboard_data/missingness.parquet,missingness.parquet,3e48cfe97a017e94e27d7dc8487a8571d1a4cdaecae7d11021a405c3066d2181,158827,134412,4,2021-01-01 to 2024-12-31,Site-day availability and natural-gap run length
+working/dashboard_data/neighbour_pairs.parquet,neighbour_pairs.parquet,80c3429a88b42223de704de20b8a78319d1e712c5f9d21e93136981754b806b8,225708,10478,5,,Site-to-site distance and daily correlation (pairs within 500 km)
+working/dashboard_data/exclusions.csv,exclusions.csv,da0638e96e87046f759632c14c41a6581b1ae1f550c9b94a3cee4e4f4dd6d357,2406,30,4,,Rows and sites removed at each preprocessing step
+working/dashboard_data/kpis.json,kpis.json,1b25dd668c8c9c4017371792a70f32b9a7bf62c81200e3d41a673f25860d755a,153,,,,Headline values written by the notebook (used as cross-checks)
+working/tables/data_dictionary.csv,data_dictionary.csv,ad3d07f3ae935a36b9c48491b8d59aca327a93c3155b3db621caa92d18441534,3618,32,6,,"Variable descriptions, dtypes, measurement levels and roles"
+working/tables/duplicate_classes.csv,duplicate_classes.csv,e5902df4aa71dca4438faffcf05b1d1d416d7ab91b3ea4823f389e63e755ddb6,116,3,3,,Classification of same-site same-date duplicate rows
+working/tables/eda_descriptives.csv,eda_descriptives.csv,93b9949e49ec77c073f3f308a1640752fd0091c057431cff1fc2819038e4324a,35498,262,15,,Notebook descriptive statistics (used to cross-check dashboard statistics)
+working/tables/eda_natural_gaps.csv,eda_natural_gaps.csv,314a9638585780cc9debecb179c13e72eb5731924896ec3734b18dbcba8d957f,32218,1070,4,2021-01-01 to 2024-12-31,Natural gap runs per site (used to cross-check gap computation)
+working/tables/eda_simultaneous_gaps.csv,eda_simultaneous_gaps.csv,5b884d966c95f32a1575f98b63f6a09947453828ba723e7a03f2760fce540a07,509,10,5,,Share of missing site-days that coincide within a metro
+working/tables/eda_freq_method.csv,eda_freq_method.csv,e4d0f58f88e4d853179c4fd29a99341874ebc798f380cc38cdca41f432792c3c,324,10,6,,Frequency of method codes among analysed site-days
+working/tables/eda_freq_event.csv,eda_freq_event.csv,d78c5d5a6865821f9abab08dced3afd1478260a4d2b7a34e8937109167572a77,88,2,5,,Frequency of exceptional-event types among analysed site-days
+working/tables/eda_freq_series_kind.csv,eda_freq_series_kind.csv,e2b24e7285422e04583a0368a4fb6d5a1bbb27a2ac6d52ed14b8d1c45f445d83,120,3,5,,Frequency of T640 series kinds among analysed site-days
+working/tables/cohort_metros.csv,cohort_metros.csv,a86756a0785f779a06a9ac14b66ab589a30965067f0cf394d03165e804829495,584,10,6,,Selected metropolitan areas and their eligible location counts
+outputs/phase1/phase1_profile.json,raw_profile.json,a1d965f8c748eb764a7f23884f4dc3d7093c50ba5edfa6a4c93131bd1304ae4b,4907,,,,Raw file profile: row and column counts per EPA yearly file
+data/raw/MANIFEST.csv,source_manifest.csv,17ea4a6cf28401a0173d2284933349e23dc64294748de0ba14607a23e8f411c8,1975,8,7,,Download URLs and SHA-256 of the raw EPA / Census files

@@ -1,0 +1,31 @@
+step,reason,rows_removed,sites_removed
+1.4 parameter (2021),Parameter Code != 88101,0,0
+1.4 sample duration (2021),Sample Duration != '1 HOUR' (24-hour / block-average summaries),426325,257
+1.4 units (2021),Units of Measure not accepted,0,0
+1.4 event type (2021),Event Type 'Excluded' (event-excluded variant of an Included reading),21,0
+1.4 parameter (2022),Parameter Code != 88101,0,0
+1.4 sample duration (2022),Sample Duration != '1 HOUR' (24-hour / block-average summaries),462252,217
+1.4 units (2022),Units of Measure not accepted,0,0
+1.4 event type (2022),Event Type 'Excluded' (event-excluded variant of an Included reading),14,0
+1.4 parameter (2023),Parameter Code != 88101,0,0
+1.4 sample duration (2023),Sample Duration != '1 HOUR' (24-hour / block-average summaries),452527,150
+1.4 units (2023),Units of Measure not accepted,0,0
+1.4 event type (2023),Event Type 'Excluded' (event-excluded variant of an Included reading),140,0
+1.4 parameter (2024),Parameter Code != 88101,0,0
+1.4 sample duration (2024),Sample Duration != '1 HOUR' (24-hour / block-average summaries),398048,110
+1.4 units (2024),Units of Measure not accepted,0,0
+1.4 event type (2024),Event Type 'Excluded' (event-excluded variant of an Included reading),17,0
+1.4 parameter (2025),Parameter Code != 88101,0,0
+1.4 sample duration (2025),Sample Duration != '1 HOUR' (24-hour / block-average summaries),407091,98
+1.4 units (2025),Units of Measure not accepted,0,0
+1.4 event type (2025),Event Type 'Excluded' (event-excluded variant of an Included reading),102,0
+1.5 T640 original methods,"Method Code 236/238 (superseded by 636/638/736/738, EPA advisory)",317398,1
+1.5 lineage overlap,lower-priority row (e.g. corrected 736/738) on a lineage-date that has a preferred row (aligned 636/638),49,0
+1.5 reference series,row belongs to a non-reference co-located series at the same site,108192,0
+1.6 exact duplicates,"same site, POC, date and summary",0,0
+1.6 invalid values,"non-finite or outside [-10.0, 2000.0] ug/m3",0,0
+1.6 invalid coordinates,"missing, zero or out-of-range coordinates",0,0
+1.6 outside contiguous US,"AK, HI, PR, VI, territories, Mexico/Canada",34421,29
+1.7 daily support,Observation Count < 18,19632,0
+1.8 co-located duplicate location,non-representative site within 1.0 km of another site,10852,13
+1.9 outside donor radius,site farther than 500 km from every cohort site,461826,350

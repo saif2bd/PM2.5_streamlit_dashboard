@@ -1,0 +1,9 @@
+# Dashboard-only dependencies (separate from the PM2.5 project's requirements.txt).
+# Tested together on Windows 11 with Python 3.14.5. Python 3.11 or newer is required (tomllib).
+streamlit==1.68.0
+plotly==7.2.0
+pandas==3.1.2
+numpy==2.5.5
+pyarrow==26.0.1
+# tests only
+pytest==9.2.0

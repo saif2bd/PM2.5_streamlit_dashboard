@@ -1,0 +1,33 @@
+name,description,dtype,measurement_level,role,example
+State Code,FIPS code of the state where the monitor resides,category,nominal,site identity (zero-padded to 2),01
+County Code,FIPS code of the county where the monitor resides,category,nominal,site identity (zero-padded to 3),003
+Site Num,"Number identifying the site, unique within the county",category,nominal,site identity (zero-padded to 4),0010
+Parameter Code,AQS code for the measured parameter (88101 = PM2.5 local conditions),category,nominal,filter,88101
+POC,Parameter Occurrence Code distinguishing instruments measuring the same parameter at one site,category,nominal,series / lineage resolution,1
+Latitude,"Monitor latitude, decimal degrees north",float64,interval,"map, donor distance, groups, feature",30.497478
+Longitude,"Monitor longitude, decimal degrees east",float64,interval,"map, donor distance, groups, feature",-87.880258
+Datum,Datum of the coordinates,category,nominal,coordinate check,NAD83
+Parameter Name,AQS name of the parameter,not loaded,nominal,check (not loaded),
+Sample Duration,Averaging period of the summarized samples,category,nominal,filter: keep '1 HOUR',24 HOUR
+Pollutant Standard,Standard whose rules were used to aggregate the statistics (blank for 1 HOUR),category,nominal,summary semantics check,PM25 24-hour 2012
+Date Local,"Calendar date of the summary, local standard time",datetime64[ns],interval,time axis; calendar features,2021-01-01 00:00:00
+Units of Measure,Units of the reported values,category,nominal,unit check,Micrograms/cubic meter (LC)
+Event Type,Exceptional-event handling of the summary (None / Included / Excluded),category,nominal,"filter: keep None, Included",None
+Observation Count,Number of samples (hourly values) contributing to the day,int64,ratio,daily support (>=18); never a predictor,1
+Observation Percent,Samples taken as a percent of samples scheduled,float64,ratio,support audit; never a predictor,100.0
+Arithmetic Mean,Average value for the day (ug/m3),float64,ratio,target variable; donor values,6.4
+1st Max Value,Highest value for the day,float64,ratio,EDA only; never a predictor,6.4
+1st Max Hour,Hour of the highest value (0-23),int64,interval (cyclic),EDA only; never a predictor,0
+AQI,Air Quality Index for the day (blank on 1 HOUR rows),float64,interval (index),not usable for 1 HOUR; never a predictor,36.0
+Method Code,Code of the sampling/analysis method (unique within parameter),category,nominal,T640 lineage rules,145
+Method Name,Description of the method,category,nominal,lineage check,R & P Model 2025 PM-2.5 Sequential Air Sampler w/VSCC - Gravimetric
+Local Site Name,Site name given by the operating agency,category,nominal,labels,"FAIRHOPE, Alabama"
+Address,Approximate street address,not loaded,nominal,not used,
+State Name,State name,category,nominal,"labels, filters",Alabama
+County Name,County name,category,nominal,labels,Baldwin
+City Name,Incorporated city name,not loaded,nominal,not used,
+CBSA Name,CBSA name in the EPA file (older titles; blank outside CBSAs),category,nominal,cross-check only; membership from Census 2023,"Daphne-Fairhope-Foley, AL"
+Date of Last Change,Last date any numeric value in the record changed in AQS,category,interval,provenance only,2024-10-16
+Elevation (aqs_sites),"Ground elevation of the site, metres above mean sea level",float64,ratio,context feature when present,64.0
+Land Use (aqs_sites),Predominant land use within 1/4 mile,object,nominal,context feature when present,RESIDENTIAL
+Location Setting (aqs_sites),Urban/suburban/rural setting,object,nominal,context feature when present,SUBURBAN

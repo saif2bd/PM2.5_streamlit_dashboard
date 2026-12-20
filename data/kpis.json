@@ -1,0 +1,8 @@
+{
+  "n_sites": 92,
+  "n_site_days": 129372,
+  "coverage_pct": 96.25,
+  "mean_pm25": 7.82,
+  "date_min": "2021-01-01",
+  "date_max": "2024-12-31"
+}

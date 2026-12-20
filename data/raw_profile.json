@@ -1,0 +1,253 @@
+{
+ "files": {
+  "aqs_monitors.zip": {
+   "sha256": "e8325216d4ec5df462a23c201e6ffa1176b2fce363c9f6b0e3f18ce6ad958525",
+   "bytes": 6919360,
+   "members": [
+    [
+     "aqs_monitors.csv",
+     160669269
+    ]
+   ]
+  },
+  "aqs_sites.zip": {
+   "sha256": "56b322f6a3d5368d055bce53d0988275c0b27fbcced3d57a6ce8f2e2b539e15a",
+   "bytes": 1018314,
+   "members": [
+    [
+     "aqs_sites.csv",
+     6046667
+    ]
+   ]
+  },
+  "daily_88101_2021.zip": {
+   "sha256": "c3f876f8cd898c3bd921db45e1a2dd39c52ed7f5bb48e82a600066a434f6afd4",
+   "bytes": 9003762,
+   "members": [
+    [
+     "daily_88101_2021.csv",
+     295117522
+    ]
+   ]
+  },
+  "daily_88101_2022.zip": {
+   "sha256": "82f5035943a447f8edebf1f0b3f774e08b81a250a86295871a8574726d6b2f94",
+   "bytes": 9687295,
+   "members": [
+    [
+     "daily_88101_2022.csv",
+     322210723
+    ]
+   ]
+  },
+  "daily_88101_2023.zip": {
+   "sha256": "4b40502e8147419643a1120c666c4aa952633094f21f65475844172bcc78833b",
+   "bytes": 9919616,
+   "members": [
+    [
+     "daily_88101_2023.csv",
+     319126720
+    ]
+   ]
+  },
+  "daily_88101_2024.zip": {
+   "sha256": "409c2d884935bd0a4099d640b7c526ecb0af1d3aac049697e34c2f9f69dbe91d",
+   "bytes": 8405604,
+   "members": [
+    [
+     "daily_88101_2024.csv",
+     284811684
+    ]
+   ]
+  },
+  "daily_88101_2025.zip": {
+   "sha256": "cc8cb80bcc0317705202d12a472918438b8bee60316f54777d6f748c58ac2661",
+   "bytes": 8647326,
+   "members": [
+    [
+     "daily_88101_2025.csv",
+     292368360
+    ]
+   ]
+  },
+  "list1_2023.xlsx": {
+   "sha256": "952c4b1e78acbb54e6ec9412434b7602fedacbf021736351a63c181bdb753629",
+   "bytes": 143798
+  }
+ },
+ "daily_88101_2021.zip": {
+  "rows": 790468,
+  "cols": [
+   "State Code",
+   "County Code",
+   "Site Num",
+   "Parameter Code",
+   "POC",
+   "Latitude",
+   "Longitude",
+   "Datum",
+   "Parameter Name",
+   "Sample Duration",
+   "Pollutant Standard",
+   "Date Local",
+   "Units of Measure",
+   "Event Type",
+   "Observation Count",
+   "Observation Percent",
+   "Arithmetic Mean",
+   "1st Max Value",
+   "1st Max Hour",
+   "AQI",
+   "Method Code",
+   "Method Name",
+   "Local Site Name",
+   "Address",
+   "State Name",
+   "County Name",
+   "City Name",
+   "CBSA Name",
+   "Date of Last Change",
+   "year"
+  ]
+ },
+ "daily_88101_2022.zip": {
+  "rows": 863466,
+  "cols": [
+   "State Code",
+   "County Code",
+   "Site Num",
+   "Parameter Code",
+   "POC",
+   "Latitude",
+   "Longitude",
+   "Datum",
+   "Parameter Name",
+   "Sample Duration",
+   "Pollutant Standard",
+   "Date Local",
+   "Units of Measure",
+   "Event Type",
+   "Observation Count",
+   "Observation Percent",
+   "Arithmetic Mean",
+   "1st Max Value",
+   "1st Max Hour",
+   "AQI",
+   "Method Code",
+   "Method Name",
+   "Local Site Name",
+   "Address",
+   "State Name",
+   "County Name",
+   "City Name",
+   "CBSA Name",
+   "Date of Last Change",
+   "year"
+  ]
+ },
+ "daily_88101_2023.zip": {
+  "rows": 847162,
+  "cols": [
+   "State Code",
+   "County Code",
+   "Site Num",
+   "Parameter Code",
+   "POC",
+   "Latitude",
+   "Longitude",
+   "Datum",
+   "Parameter Name",
+   "Sample Duration",
+   "Pollutant Standard",
+   "Date Local",
+   "Units of Measure",
+   "Event Type",
+   "Observation Count",
+   "Observation Percent",
+   "Arithmetic Mean",
+   "1st Max Value",
+   "1st Max Hour",
+   "AQI",
+   "Method Code",
+   "Method Name",
+   "Local Site Name",
+   "Address",
+   "State Name",
+   "County Name",
+   "City Name",
+   "CBSA Name",
+   "Date of Last Change",
+   "year"
+  ]
+ },
+ "daily_88101_2024.zip": {
+  "rows": 740924,
+  "cols": [
+   "State Code",
+   "County Code",
+   "Site Num",
+   "Parameter Code",
+   "POC",
+   "Latitude",
+   "Longitude",
+   "Datum",
+   "Parameter Name",
+   "Sample Duration",
+   "Pollutant Standard",
+   "Date Local",
+   "Units of Measure",
+   "Event Type",
+   "Observation Count",
+   "Observation Percent",
+   "Arithmetic Mean",
+   "1st Max Value",
+   "1st Max Hour",
+   "AQI",
+   "Method Code",
+   "Method Name",
+   "Local Site Name",
+   "Address",
+   "State Name",
+   "County Name",
+   "City Name",
+   "CBSA Name",
+   "Date of Last Change",
+   "year"
+  ]
+ },
+ "daily_88101_2025.zip": {
+  "rows": 758834,
+  "cols": [
+   "State Code",
+   "County Code",
+   "Site Num",
+   "Parameter Code",
+   "POC",
+   "Latitude",
+   "Longitude",
+   "Datum",
+   "Parameter Name",
+   "Sample Duration",
+   "Pollutant Standard",
+   "Date Local",
+   "Units of Measure",
+   "Event Type",
+   "Observation Count",
+   "Observation Percent",
+   "Arithmetic Mean",
+   "1st Max Value",
+   "1st Max Hour",
+   "AQI",
+   "Method Code",
+   "Method Name",
+   "Local Site Name",
+   "Address",
+   "State Name",
+   "County Name",
+   "City Name",
+   "CBSA Name",
+   "Date of Last Change",
+   "year"
+  ]
+ }
+}

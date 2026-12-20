@@ -1,0 +1,11 @@
+cbsa_code,cbsa_title,n_locations,n_site_ids,rank,selected
+37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",13,13,1,True
+29820,"Las Vegas-Henderson-North Las Vegas, NV",11,11,2,True
+38060,"Phoenix-Mesa-Chandler, AZ",10,10,3,True
+16980,"Chicago-Naperville-Elgin, IL-IN",9,9,4,True
+35620,"New York-Newark-Jersey City, NY-NJ",9,9,5,True
+41860,"San Francisco-Oakland-Fremont, CA",9,9,6,True
+14460,"Boston-Cambridge-Newton, MA-NH",8,8,7,True
+33460,"Minneapolis-St. Paul-Bloomington, MN-WI",8,8,8,True
+38300,"Pittsburgh, PA",8,8,9,True
+17140,"Cincinnati, OH-KY-IN",7,7,10,True
